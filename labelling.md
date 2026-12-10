@@ -1,32 +1,22 @@
-| Nodo en Sitemap | Etiqueta Recomendada (Label) | Tipo de Elemento / UI | Ubicación / Contexto |
-| :--- | :--- | :--- | :--- |
-| Página Principal | Inicio | Enlace / Logo | Navegación superior pública |
-| Iniciar sesión | Iniciar Sesión | Botón secundario | Header público |
-| Crear cuenta | Registrarse | Botón primario (CTA) | Header público |
-| Acerca de / Cómo funciona | Cómo Funciona | Enlace | Menú / Footer público |
-| Entrar como Invitado | Explorar como Invitado | Botón alternativo | Landing pública |
-| Dashboard General | Panel General | Vista principal | Menú principal (Autenticado) |
-| Aplicar filtros rápidos | Filtros Rápidos | Chip / Control contextual | Panel General |
-| Mis Personajes | Mis Personajes | Módulo | Menú privado |
-| Añadir / Sincronizar | Sincronizar Personaje | Botón de acción | Módulo Mis Personajes |
-| Ver ficha de personaje | Ficha de Personaje | Enlace / Card | Módulo Mis Personajes |
-| Editar / Eliminar personaje | Editar / Eliminar | Modal / Menú de opciones | Ficha de Personaje |
-| Coleccionismo | Coleccionismo | Módulo | Menú privado |
-| Monturas y Mascotas | Monturas y Mascotas | Subsección | Módulo Coleccionismo |
-| Aplicar filtros | Filtrar Colección | Menú desplegable / Filtro | Subsección Monturas y Mascotas |
-| Logros y Cosméticos | Logros y Transfiguraciones | Subsección | Módulo Coleccionismo |
-| Rutas de farmeo antiguo | Rutas de Farmeo | Subsección | Módulo Coleccionismo |
-| Marcar completada | Completado | Casilla (Checkbox) / Toggle | Subsección Rutas de Farmeo |
-| Progreso Semanal | Progreso Semanal | Módulo | Menú privado |
-| Míticas+ | Míticas+ | Subsección | Módulo Progreso Semanal |
-| Bandas de temporada | Bandas de Temporada | Subsección | Módulo Progreso Semanal |
-| La Gran Cámara | La Gran Cámara | Subsección | Módulo Progreso Semanal |
-| Actualizar estado manualmente | Actualizar Progreso | Botón de acción | Subsección La Gran Cámara |
-| Mi Perfil / Cuenta | Mi Cuenta | Menú desplegable | Menú privado |
-| Ver datos de cuenta | Datos de Cuenta | Enlace / Vista | Menú Mi Cuenta |
-| Cambiar contraseña | Seguridad | Enlace / Vista | Menú Mi Cuenta |
-| Configuración | Configuración | Enlace / Vista | Menú Mi Cuenta |
-| Buscar perfil de usuario | Buscar Usuario | Campo de búsqueda | Flujo Invitado / Público |
-| Ver perfil público del usuario | Perfil Público | Vista pública | Flujo Invitado / Público |
-| Ver personajes del usuario | Personajes | Pestaña / Filtro | Vista Perfil Público |
-| Ver progreso y colecciones | Progreso y Colecciones | Pestaña / Filtro | Vista Perfil Público |
+# Labelling del Sistema
+
+| Label | Scope Note |
+| :--- | :--- |
+| **Página Principal / Inicio (Dashboard)** | Página principal de la aplicación con el visor estilo Armería del personaje activo y acceso común al HUD de navegación. |
+| **Iniciar sesión** | Pantalla de acceso mediante credenciales de usuario o cuenta de Battle.net para cargar el perfil personal. |
+| **Crear cuenta** | Formulario de registro para crear un nuevo perfil de usuario en la plataforma. |
+| **Modo Invitado** | Vista pública de solo lectura que permite consultar el progreso y equipo de cualquier personaje sin iniciar sesión. |
+| **Buscador de personajes** | Barra de búsqueda superior persistente que permite localizar y cargar la ficha pública de otros jugadores por nombre y reino. |
+| **Monturas** | Sección lateral que muestra el catálogo de monturas obtenidas y pendientes, con filtros por tipo, fuente y estado. |
+| **Mascotas** | Sección lateral dedicada al registro de mascotas de duelo y compañía conseguidas o por conseguir, con opciones de filtrado. |
+| **Transfiguraciones** | Sección lateral para gestionar y marcar apariencias cosméticas conseguidas, filtrables por hueco de equipo (*slot*). |
+| **Míticas+ & Bandas** | Vista en dos columnas que muestra el progreso de mazmorras Míticas+ y jefes de banda derrotados, filtrable por expansión, temporada o nivel. |
+| **Best In Slot (BiS)** | Planificador de equipo óptimo por hueco que permite sincronizar las piezas actuales del personaje y exportar la lista objetivo. |
+| **Logros** | Panel que lista los logros completados y pendientes del personaje, filtrables por categoría, expansión y estado. |
+| **Alters** | Vista de gestión de personajes vinculados a la cuenta que permite sincronizar nuevos personajes y seleccionar cuál visualizar. |
+| **Config. Perfil** | Pantalla de ajustes donde el usuario edita sus datos personales, vincula o actualiza su cuenta de Battle.net y configura la privacidad del perfil. |
+| **Logout** | Botón de la barra inferior que cierra la sesión activa del usuario y redirige a la pantalla de inicio de sesión. |
+| **Resets semanales** | Indicador superior derecho que muestra el tiempo restante hasta el reinicio semanal de actividades del servidor. |
+| **Subasta negra** | Panel informativo inferior izquierdo que muestra los artículos activos disponibles en la Casa de Subastas del Mercado Negro. |
+| **Patch notes / Cambios en la página** | Acceso inferior derecho que muestra las novedades, actualizaciones y notas de versión de la aplicación web. |
+| **Girar / Centrar / Zoom** | Botones de control situados bajo el visor del personaje que permiten rotar, centrar o acercar la vista del modelo en la Armería. |
