@@ -1,6 +1,6 @@
 # Branding y Logotipo
 
-## 1. Identidad de Marca
+## 1. Identidad de marca
 
 - **Nombre del proyecto:** Adalid Tracker
 - **Concepto y _Naming_:**
@@ -11,13 +11,13 @@
 
 ---
 
-## 2. Logotipo Oficial
+## 2. Logotipo oficial
 
 ![Logotipo Oficial de Adalid Tracker](assets/AdalidTracker_NoBackground.png)
 
 ---
 
-## 3. Anatomía y Simbolismo del Logotipo
+## 3. Anatomía y simbolismo del Logotipo
 
 El logotipo principal es un **imagotipo emblemático** diseñado con acabado ilustrado de fantasía medieval-arcana[cite: 5]:
 
@@ -28,7 +28,7 @@ El logotipo principal es un **imagotipo emblemático** diseñado con acabado ilu
 
 ---
 
-## 4. Paleta Cromática de Marca (Extraída del Logotipo)
+## 4. Paleta cromática de marca (Extraída del logotipo)
 
 Los colores principales de la identidad nacen directamente del emblema para asegurar coherencia total junto a la interfaz clásica:
 
@@ -41,7 +41,7 @@ Los colores principales de la identidad nacen directamente del emblema para aseg
 
 ---
 
-## 5. Normas de Uso y Aplicaciones
+## 5. Normas de uso y aplicaciones
 
 Para preservar la integridad visual del logotipo en toda la aplicación web y documentación:
 
